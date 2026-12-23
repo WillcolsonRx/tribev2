@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "description": "Synthetic demonstration only, not TRIBE output",
+  "model": "synthetic-fixture-v1 (not neural data)",
+  "space": "illustrative ROI labels, no neuroanatomical coordinates",
+  "units": "arbitrary synthetic units",
+  "time_reference": "stimulus seconds, zero lag (synthetic)",
+  "conditions": {
+    "audio_video": {"predictions": "audio_video.csv", "events": "events.csv", "duration": 4},
+    "audio_only": {"predictions": "audio_only.csv"},
+    "video_only": {"predictions": "video_only.csv"},
+    "control": {"predictions": "control.csv"}
+  },
+  "contrasts": {
+    "visual_contribution": {"audio_video": 1, "audio_only": -1},
+    "auditory_contribution": {"audio_video": 1, "video_only": -1},
+    "interaction": {"audio_video": 1, "audio_only": -1, "video_only": -1, "control": 1}
+  }
+}

@@ -1,0 +1,5 @@
+type,start,duration,timeline,text
+Video,0,4,run,
+Audio,0,4,run,
+Word,0.5,0.5,run,example
+Word,2,0.5,run,stimulus
