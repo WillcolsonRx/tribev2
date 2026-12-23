@@ -1,0 +1,40 @@
+{
+  "workload": {
+    "rows_per_condition": 1000,
+    "conditions": 6,
+    "contrasts": 12,
+    "rois": 8,
+    "trials": 3
+  },
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "verified_equal_checksums": true,
+  "median_seconds": {
+    "fused": 0.08883887599995433,
+    "repeated": 0.5140148460000091
+  },
+  "individual_seconds": {
+    "fused": [
+      0.09244180399991819,
+      0.08883887599995433,
+      0.08757025799991425
+    ],
+    "repeated": [
+      0.49966939599994475,
+      0.5140148460000091,
+      0.5289852459998201
+    ]
+  },
+  "peak_traced_python_bytes": {
+    "fused": 387084,
+    "repeated": 383829
+  },
+  "speedup_repeated_over_fused": 5.78592243783311,
+  "csv_data_passes": {
+    "fused": 6,
+    "repeated": 72
+  },
+  "scope": "In-memory consumption of streaming contrast results, includes per-pass source rehash; excludes plan compilation, disk output, model inference. Python allocation peak is not process RSS."
+}
